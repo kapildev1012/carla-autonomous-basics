@@ -25,7 +25,7 @@ small kink in the test path where the bend joins the S-curve.
 # terminal 1
 ./CarlaUE4.sh -quality-level=Low
 # terminal 2
-pip install -r requirements.txt
+bash install.sh   # pip packages + downloads CARLA 0.9.15
 python3 scripts/01_spawn_and_camera.py --frames 200
 python3 scripts/02_pid_pure_pursuit.py --speed 30 --length 400
 python3 scripts/plot_carla_log.py results/carla_log.csv
